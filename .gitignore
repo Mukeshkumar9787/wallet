@@ -1,0 +1,9 @@
+*.db
+*.db-*
+__pycache__/
+.venv/
+.env
+.pytest_cache/
+.codex/
+.aws/
+.agents/
